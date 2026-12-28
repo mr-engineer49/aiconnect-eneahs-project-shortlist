@@ -70,25 +70,3 @@ Open http://localhost:5173.
 - `Chat` uses `useAiChat({ system })` which returns `turns`, `send`, `stop`, `reset`, `busy`, `error`, `connected` and `answering`. `send(question)` routes the question through the connected provider (or free answers when eligible); answers stream back into `turns`.
 
 See `docs/IMPLEMENTATION_EXPLANATION.md` for details.
-
-## Scripts
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Vite dev server |
-| `npm run build` | TypeScript check + production build |
-| `npm run lint` | ESLint |
-| `npm run preview` | Preview the production build |
-
-## Publishing to GitHub
-
-```bash
-git init
-git add .
-git commit -m "TestPilot AI: TensorPass AI Connect demo"
-git branch -M main
-git remote add origin https://github.com/<you>/<repo>.git
-git push -u origin main
-```
-
-Make sure `.env` is gitignored (it is, by the Vite template) — only `.env.example` is committed.
